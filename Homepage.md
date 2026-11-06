@@ -1,4 +1,4 @@
-<img width="1058" height="580" alt="Welcome to the Katana Linux wiki!" src="https://github.com/user-attachments/assets/b3628c7a-d322-4c8f-80e0-9174397ad999" />
+<img width="1058" height="530" alt="Welcome to the Katana Linux wiki!" src="https://github.com/user-attachments/assets/b3628c7a-d322-4c8f-80e0-9174397ad999" />
 
 <div align="center">
 
